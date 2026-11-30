@@ -40,22 +40,22 @@
     {
       "id": "sukisu-ultra",
       "cat": "root",
-      "name": "SukiSU Ultra",
+      "name": "SukiSU Nova",
       "author": "ShirkNeko",
-      "version": "v4.3.0",
-      "date": "2026-10-29",
-      "stars": "7.0k",
+      "version": "v3.0.0",
+      "date": "2026-11-15",
+      "stars": "7.6k",
       "desc": "同樣是核心層級 Root 方案，KernelSU 的衍生分支，另外支援 KPM（核心模組）功能。",
       "links": [
         {
           "label": "下載",
-          "url": "https://github.com/SukiSU-Ultra/SukiSU-Ultra/releases",
+          "url": "https://github.com/SukiSU-Nova/SukiSU-Nova/releases",
           "primary": true,
           "linkType": "page"
         },
         {
           "label": "GitHub",
-          "url": "https://github.com/SukiSU-Ultra/SukiSU-Ultra",
+          "url": "https://github.com/SukiSU-Nova/SukiSU-Nova",
           "linkType": "page"
         }
       ]
@@ -181,8 +181,8 @@
       "cat": "game",
       "name": "Pokémon GO（Play 商店原版）",
       "author": "Niantic, Inc.",
-      "version": "0.437",
-      "date": "2026-11-10",
+      "version": "0.439",
+      "date": "2026-11-18",
       "stars": "",
       "pkg": "com.nianticlabs.pokemongo",
       "desc": "Google Play 商店的原版 Pokémon GO。版本號取自 APKMirror，下載請到 Play 商店。",
@@ -200,8 +200,8 @@
       "cat": "game",
       "name": "Pokémon GO（三星 Galaxy Store 版）",
       "author": "Niantic, Inc.",
-      "version": "0.437",
-      "date": "2026-11-19",
+      "version": "0.439",
+      "date": "2026-11-25",
       "stars": "",
       "desc": "三星 Galaxy Store 發行的 Pokémon GO 版本，搭配下方的 Galaxy Store 使用。",
       "links": [
