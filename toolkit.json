@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-14",
   "memo": "歡迎使用 ASD工具箱。軟體版本與教學會持續更新，遇到問題請先查「教學」，找不到再透過社群聯絡我們。",
   "categories": [
     {
@@ -18,9 +18,9 @@
       "cat": "root",
       "name": "KernelSU",
       "author": "tiann",
-      "version": "v3.3.1",
-      "date": "2026-10-12",
-      "stars": "21.2k",
+      "version": "v3.3.2",
+      "date": "2026-12-12",
+      "stars": "21.9k",
       "desc": "核心層級（Kernel-based）的 Root 解決方案，提供裝置 Root 權限的核心框架，是常用的 ROOT 底層元件之一。",
       "links": [
         {
@@ -181,8 +181,8 @@
       "cat": "game",
       "name": "Pokémon GO（Play 商店原版）",
       "author": "Niantic, Inc.",
-      "version": "0.441.0",
-      "date": "2026-12-04",
+      "version": "0.441.1",
+      "date": "2026-12-11",
       "stars": "",
       "pkg": "com.nianticlabs.pokemongo",
       "desc": "Google Play 商店的原版 Pokémon GO。版本號取自 APKMirror，下載請到 Play 商店。",
@@ -200,8 +200,8 @@
       "cat": "game",
       "name": "Pokémon GO（三星 Galaxy Store 版）",
       "author": "Niantic, Inc.",
-      "version": "0.439.0",
-      "date": "2026-11-24",
+      "version": "0.441.1",
+      "date": "2026-12-11",
       "stars": "",
       "desc": "三星 Galaxy Store 發行的 Pokémon GO 版本，搭配下方的 Galaxy Store 使用。",
       "links": [
@@ -238,7 +238,7 @@
       "cat": "game",
       "name": "PGTools",
       "author": "pgtools.net",
-      "version": "6.1.1",
+      "version": "6.1.8",
       "date": "",
       "stars": "",
       "desc": "結合定位模擬與自動化功能的第三方工具（自動捕捉寶可夢等），需搭配 Root 裝置使用。",
