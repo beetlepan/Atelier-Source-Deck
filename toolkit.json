@@ -182,7 +182,7 @@
       "name": "Pokémon GO（Play 商店原版）",
       "author": "Niantic, Inc.",
       "version": "0.441.1",
-      "date": "2026-12-11",
+      "date": "2026-12-09",
       "stars": "",
       "pkg": "com.nianticlabs.pokemongo",
       "desc": "Google Play 商店的原版 Pokémon GO。版本號取自 APKMirror，下載請到 Play 商店。",
@@ -201,7 +201,7 @@
       "name": "Pokémon GO（三星 Galaxy Store 版）",
       "author": "Niantic, Inc.",
       "version": "0.441.1",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "stars": "",
       "desc": "三星 Galaxy Store 發行的 Pokémon GO 版本，搭配下方的 Galaxy Store 使用。",
       "links": [
@@ -302,7 +302,7 @@
       "cat": "game",
       "name": "PolygonX",
       "author": "Evermore Labs",
-      "version": "0.40.2",
+      "version": "0.41.1",
       "date": "",
       "stars": "",
       "pkg": "com.evermorelabs.polygonx",
@@ -311,7 +311,7 @@
       "links": [
         {
           "label": "下載 APK",
-          "url": "https://polygonx.dl.assets.evermorelabs.io/apk/com.evermorelabs.polygonx-0.40.2.apk",
+          "url": "https://polygonx.dl.assets.evermorelabs.io/apk/com.evermorelabs.polygonx-0.41.1.apk",
           "primary": true,
           "linkType": "apk-direct"
         }
